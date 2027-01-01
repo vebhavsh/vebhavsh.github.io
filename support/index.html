@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support my tools — Vaibhav Sharma (vebhavsh)</title>
+  <meta name="description" content="Support my tools and help maintain free, local-first extensions built by Vaibhav Sharma." />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <script src="../theme.js"></script>
+  <script src="../contact-guard.js"></script>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../index.html" class="brand">
+        <span>Vaibhav Sharma</span>
+        <span class="brand-handle">vebhavsh</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html">Tools</a>
+        <a href="./index.html" class="is-current">Support my tools</a>
+        <a href="https://github.com/vebhavsh" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="themeToggle" type="button" class="theme-btn" aria-label="Switch color theme">
+          <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1 id="supportHeading">Support my tools</h1>
+      <p id="supportIntro">
+        Everything here is free to use with no locked features or subscriptions. If a tool
+        saves you time and you want to help keep it maintained, you can leave a small one-time tip below.
+      </p>
+    </section>
+
+    <div class="section-label">Choose a payment option</div>
+    <section id="paymentGrid" class="grid grid-2">
+      <article id="cardIndia" class="card">
+        <div class="card-top">
+          <h2>India</h2>
+          <span id="badgeIndia" class="badge" hidden>Suggested for India</span>
+        </div>
+        <p>Scan this UPI QR from GPay, PhonePe, Paytm, or any UPI app.</p>
+        <div class="qr-box">
+          <img src="./assets/upi-qr.png" width="250" height="250" alt="UPI QR code for Vaibhav Sharma" decoding="async" data-qr-image />
+          <div class="qr-fallback" hidden>QR image could not be loaded.</div>
+        </div>
+        <div class="pay-id-row" data-contact="upi">
+          <span class="pay-label">UPI ID</span>
+          <span class="pay-id" data-role="masked" aria-live="polite">v••••••••6@oksbi</span>
+          <span class="pay-id" data-role="revealed" hidden></span>
+          <span class="pay-actions">
+            <button type="button" class="btn btn-sm" data-action="reveal">Reveal</button>
+            <button type="button" class="btn btn-sm" data-action="copy">Copy</button>
+          </span>
+        </div>
+        <a id="btnIndia" class="btn btn-primary" target="_blank" rel="noopener noreferrer" hidden>Open UPI payment page</a>
+      </article>
+
+      <article id="cardGlobal" class="card">
+        <div class="card-top">
+          <h2>International</h2>
+          <span id="badgeGlobal" class="badge" hidden>Suggested outside India</span>
+        </div>
+        <p>Scan this PayPal QR for international payments.</p>
+        <p class="inline-note">Using PayPal in India? Indian PayPal accounts only receive international payments, so use the UPI card instead.</p>
+        <div class="qr-box">
+          <img src="./assets/paypal-qr.png" width="250" height="250" alt="PayPal QR code for Vaibhav Sharma" decoding="async" data-qr-image />
+          <div class="qr-fallback" hidden>QR image could not be loaded.</div>
+        </div>
+        <div class="pay-id-row" data-contact="paypal">
+          <span class="pay-label">PayPal email</span>
+          <span class="pay-id" data-role="masked" aria-live="polite">v••••••••6@g•••l.com</span>
+          <span class="pay-id" data-role="revealed" hidden></span>
+          <span class="pay-actions">
+            <button type="button" class="btn btn-sm" data-action="reveal">Reveal</button>
+            <button type="button" class="btn btn-sm" data-action="copy">Copy</button>
+          </span>
+        </div>
+        <a id="btnGlobal" class="btn btn-primary" target="_blank" rel="noopener noreferrer" hidden>Open PayPal payment page</a>
+      </article>
+    </section>
+
+    <p id="setupNotice" class="inline-note" hidden></p>
+
+    <div class="section-label">Free ways to help</div>
+    <section class="grid grid-2">
+      <div class="card">
+        <h3>Report a bug or suggest an idea</h3>
+        <p>Found a weird filename, edge case, or feature idea? Send a quick note through the feedback form.</p>
+        <div class="card-links">
+          <a id="btnFeedback" class="btn btn-sm" target="_blank" rel="noopener noreferrer" hidden>Open Feedback Form</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Privacy note</h3>
+        <p>
+          Tips are handled directly by the external payment provider. No payment details or
+          personal data pass through any extension or this site.
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2027 Vaibhav Sharma (vebhavsh)</span>
+      <div class="footer-links">
+        <a href="../index.html">All Tools</a>
+        <a href="../tidydrop/privacy/index.html">TidyDrop Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

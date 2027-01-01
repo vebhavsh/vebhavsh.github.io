@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyDrop Privacy Policy — Vaibhav Sharma</title>
+  <meta name="description" content="Plain-English privacy policy for the TidyDrop browser extension." />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <script src="../../theme.js"></script>
+  <script src="../../contact-guard.js"></script>
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../../index.html" class="brand">
+        <span>Vaibhav Sharma</span>
+        <span class="brand-handle">vebhavsh</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html">Tools</a>
+        <a href="../index.html">TidyDrop</a>
+        <a href="../../support/index.html?app=tidydrop">Support Us!!</a>
+        <button id="themeToggle" type="button" class="theme-btn" aria-label="Switch color theme">
+          <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="prose">
+      <h1>TidyDrop Privacy Policy</h1>
+      <p class="updated">Last updated: January 1, 2027 · Developer: Vaibhav Sharma (vebhavsh)</p>
+
+      <p>
+        TidyDrop is built to run entirely on your own device. It does not operate a backend
+        server, does not require an account, does not display ads, and does not collect,
+        sell, or transmit any user data.
+      </p>
+
+      <h2>What stays on your computer</h2>
+      <p>Using your browser's local extension storage (<code>chrome.storage.local</code>), TidyDrop saves:</p>
+      <ul>
+        <li>Original and renamed filenames, file size, MIME type, download status, and timestamp.</li>
+        <li>Source website hostname and a cleaned source link with known tracking and sensitive parameters (such as tokens, signatures, and keys) removed.</li>
+        <li>A SHA-256 hash of the canonical download URL so TidyDrop can flag duplicate downloads without storing raw sensitive query strings.</li>
+        <li>Optional webpage title context, only if you manually opt in to that setting.</li>
+        <li>Your preferences (paused state, notification mute, default Temp timer, and theme choice) and basic local summary counters.</li>
+      </ul>
+      <p>
+        Temporary runtime data (such as the active Temp folder timer, queued right-click Temp
+        downloads, and burst-notification timestamps) is stored only in
+        <code>chrome.storage.session</code> and cleared automatically when you close the browser.
+        The popup also stores only the string <code>light</code> or <code>dark</code> in
+        extension <code>localStorage</code> to avoid a white flash when opening.
+      </p>
+
+      <h2>What TidyDrop does not do</h2>
+      <ul>
+        <li>It does not upload filenames, browsing history, URLs, or downloaded files anywhere.</li>
+        <li>It does not run analytics, crash telemetry, or third-party scripts inside the extension.</li>
+        <li>It includes no payment SDKs and does not collect or transmit payment information.</li>
+        <li>It does not read or record downloads made in Incognito / Private windows (<code>incognito: "not_allowed"</code>).</li>
+        <li>It never deletes files automatically—permanent deletion only happens when you confirm it inside the extension.</li>
+      </ul>
+
+      <h2>Browser permissions explained</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Why it is needed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>downloads</code></td>
+              <td>Rename messy downloads, route files to <code>TidyDrop_Temp</code>, check file size/status, show folders, and delete files you confirm.</td>
+            </tr>
+            <tr>
+              <td><code>downloads.open</code></td>
+              <td>Let you open safe non-executable downloads directly from the popup.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Save your download ledger, settings, and temporary session timer locally.</td>
+            </tr>
+            <tr>
+              <td><code>contextMenus</code></td>
+              <td>Add the right-click option "Save to TidyDrop_Temp folder".</td>
+            </tr>
+            <tr>
+              <td><code>notifications</code></td>
+              <td>Show local duplicate alerts (can be muted anytime in Settings).</td>
+            </tr>
+            <tr>
+              <td><code>tabs</code> <em>(optional)</em></td>
+              <td>Disabled by default. Requested only if you turn on "Use webpage titles for names" in Settings; removed when turned off.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>External links &amp; tips</h2>
+      <p>
+        TidyDrop includes optional links to this website, including Support Us!!, the Privacy
+        Policy, and Feedback. If you choose to click them or make a voluntary tip, those external
+        websites and payment providers operate under their own privacy policies. TidyDrop
+        never accesses payment details.
+      </p>
+
+      <h2>How to delete your data</h2>
+      <p>
+        Open TidyDrop → <strong>Settings &amp; Stats</strong> → click <strong>Clear History</strong>
+        twice to wipe the saved download ledger. Uninstalling TidyDrop removes all locally
+        stored extension data immediately.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or bug reports, use the feedback link on the
+        <a href="../../support/index.html?app=tidydrop">Support Us!! page</a>, or use the
+        protected contact address below.
+      </p>
+      <div class="pay-id-row" data-contact="paypal">
+        <span class="pay-label">Privacy contact</span>
+        <span class="pay-id" data-role="masked" aria-live="polite">v••••••••6@g•••l.com</span>
+        <span class="pay-id" data-role="revealed" hidden></span>
+        <span class="pay-actions">
+          <button type="button" class="btn btn-sm" data-action="reveal">Reveal</button>
+          <button type="button" class="btn btn-sm" data-action="copy">Copy</button>
+        </span>
+      </div>
+      <p>This static support website performs zero tracking and makes no tracking or analytics network requests.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2027 Vaibhav Sharma (vebhavsh)</span>
+      <div class="footer-links">
+        <a href="../../index.html">All Tools</a>
+        <a href="../index.html">TidyDrop</a>
+        <a href="../../support/index.html?app=tidydrop">Support Us!!</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyDrop — Clean Up Messy Browser Downloads</title>
+  <meta name="description" content="Zero-config download renamer, duplicate flagger, temporary folder manager, and source ledger that runs 100% locally." />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../index.html" class="brand">
+        <span>Vaibhav Sharma</span>
+        <span class="brand-handle">vebhavsh</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html">Tools</a>
+        <a href="./privacy/index.html">Privacy</a>
+        <a href="../support/index.html?app=tidydrop">Support Us!!</a>
+        <button id="themeToggle" type="button" class="theme-btn" aria-label="Switch color theme">
+          <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>TidyDrop</h1>
+      <p>
+        Stop ending up with <code>document (3).pdf</code>, <code>unnamed.png</code>, and
+        identical WhatsApp image names. TidyDrop organizes downloads on the fly—no rules
+        to write, no servers, and original names are never lost.
+      </p>
+      <div class="hero-actions">
+        <span class="badge badge-amber">Chrome Web Store link coming soon</span>
+        <a href="./privacy/index.html" class="btn">Privacy Policy</a>
+        <a href="../support/index.html?app=tidydrop" class="btn">Support Us!!</a>
+      </div>
+    </section>
+
+    <div class="section-label">What it does</div>
+    <section class="grid grid-2">
+      <div class="card">
+        <h3>Smart renaming</h3>
+        <ul class="feature-list">
+          <li>Adds year-month and source website to generic files like <code>document.pdf</code> or UUID exports.</li>
+          <li>Reformats WhatsApp, camera, and screenshot names with unique 24-hour timestamps.</li>
+          <li>Leaves clean filenames, version numbers, and installers untouched.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Duplicate &amp; trash control</h3>
+        <ul class="feature-list">
+          <li>Flags exact duplicates, possible duplicates, and newer file versions separately.</li>
+          <li>Route throwaway downloads to <code>TidyDrop_Temp</code> with a timer or right-click menu.</li>
+          <li>Review a checklist before deleting anything permanently from your PC.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Source ledger</h3>
+        <ul class="feature-list">
+          <li>Search downloads by current name, original name, or website.</li>
+          <li>Copy the original filename back with one click.</li>
+          <li>Jump back to the download page with tracking query parameters stripped.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Built for safety &amp; clarity</h3>
+        <ul class="feature-list">
+          <li>Works completely offline in Chrome and Brave (Manifest V3).</li>
+          <li>Ignores Incognito / Private windows completely.</li>
+          <li>Includes matched Light and matte graphite Dark themes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="section-label">Good to know</div>
+    <section class="card">
+      <p>
+        TidyDrop <strong>flags and helps you remove</strong> duplicates—it does not silently
+        block downloads. If you already run another download-renaming extension, both may
+        compete to name the same file.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2027 Vaibhav Sharma (vebhavsh)</span>
+      <div class="footer-links">
+        <a href="../index.html">All Tools</a>
+        <a href="./privacy/index.html">Privacy Policy</a>
+        <a href="../support/index.html?app=tidydrop">Support Us!!</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
